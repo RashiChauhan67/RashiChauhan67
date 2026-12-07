@@ -128,32 +128,6 @@ Publications in computer vision, deep learning, generative AI and cloud computin
 <a href="https://scholar.google.com/citations?user=5aJitiMAAAAJ&hl=en"><img src="https://img.shields.io/badge/View%20all%20publications-Google%20Scholar-4F6D9A?style=for-the-badge&logo=googlescholar&logoColor=white" alt="View all publications on Google Scholar"></a>
 </div>
 
-## GitHub Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=RashiChauhan67&show_icons=true&theme=transparent&title_color=7aa2ff&icon_color=b69cff&text_color=a0a9bb&hide_border=true&include_all_commits=true&count_private=true">
-  <img alt="Rashi's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=RashiChauhan67&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" height="165">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=RashiChauhan67&layout=compact&theme=transparent&title_color=7aa2ff&text_color=a0a9bb&hide_border=true&langs_count=8">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RashiChauhan67&layout=compact&hide_border=true&langs_count=8" height="165">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=RashiChauhan67&theme=dark&background=00000000&hide_border=true&ring=7aa2ff&fire=b69cff&currStreakLabel=a0a9bb">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=RashiChauhan67&hide_border=true" height="165">
-</picture>
-
-<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=RashiChauhan67&bg_color=00000000&color=7aa2ff&line=b69cff&point=5eead4&area=true&hide_border=true" width="100%">
-
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=RashiChauhan67&style=flat-square&color=7aa2ff&label=PROFILE+VIEWS">
-
-</div>
-
-<sub>Stat cards are third-party and can be briefly rate-limited; they refresh automatically.</sub>
-
 ## Certifications
 
 <img src="https://cdn.simpleicons.org/nvidia/8DB255" height="20" alt="NVIDIA" align="absmiddle">&nbsp; **NVIDIA Certified Associate** · AI Infrastructure & Operations · 2025  
